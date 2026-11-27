@@ -1,0 +1,37 @@
+# suite.yaml 示例（ClawHunt #1992，S5-EVAL-005）
+# critical 字段出错则用例不通过；其余字段出错只拉低 F1。
+# 只用本样品 suite.py 支持的 YAML 子集：fields 列表、标量键、
+# 一层嵌套 mapping / item_fields。
+fields:
+  - name: company_name
+    type: string
+    critical: false
+  - name: contact_date
+    type: date
+    critical: false
+  - name: contract_amount_fen
+    type: money_fen
+    critical: true
+  - name: discount_rate_bp
+    type: rate_bp
+    critical: false
+  - name: uscc
+    type: uscc
+    critical: true
+  - name: status
+    type: enum
+    critical: false
+    mapping:
+      待审核: pending
+      已通过: approved
+      已驳回: rejected
+  - name: payment_nodes
+    type: list
+    critical: false
+    key: seq
+    item_fields:
+      amount_fen: money_fen
+      due_date: date
+  - name: summary
+    type: summary
+    critical: false
