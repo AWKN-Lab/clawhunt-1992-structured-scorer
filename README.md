@@ -76,7 +76,7 @@ for name, fr in result.fields.items():
 - 变异自证：MUTATION CHECK: PASS（见 evidence/mutation-20261127.log）
 - MANIFEST：全部文件 sha256sum -c 全 OK（见 README 末尾说明）
 - 一键复跑：SELFTEST: PASS（见 evidence/selftest-setup-sh-20261127.log）
-- 全新克隆验证：HEAD 待推送后补记
+- 全新克隆验证：HEAD 2da072bc03a09699b8a6bfd72b4193d6c7236003 上 bash setup.sh 实测 SELFTEST: PASS
 
 ## 验收标准逐条对照
 

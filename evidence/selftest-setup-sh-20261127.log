@@ -1,4 +1,4 @@
-SELFTEST run: 2026-11-27T13:13:04Z
+SELFTEST run: 2026-11-27T13:14:58Z
 pytest: PASS (see step 1/3 output above)
 mutation check: PASS (see step 2/3 output above)
 MANIFEST: OK (see step 3/3 output above)
